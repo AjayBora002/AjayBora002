@@ -1,203 +1,199 @@
-<h1 align="center">Ajay Bora</h1>
+<!-- ===================== HEADER ===================== -->
+<div align="center">
 
-<p align="center">
-  <b>Data Engineer & Full-Stack Developer</b><br/>
-  <i>Specializing in robust ETL pipelines, applied machine learning, and scalable web architectures</i>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Ajay%20Bora&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineer%20%C2%B7%20ML%20%C2%B7%20Full-Stack%20Developer&descSize=20&descAlignY=60&animation=fadeIn" alt="Ajay Bora header" width="100%" />
 
-<p align="center">
-  <a href="mailto:boraajay26@gmail.com"><img src="https://img.shields.io/badge/Email-boraajay26%40gmail.com-007ACC?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/ajay-bora-79b5b0340"><img src="https://img.shields.io/badge/LinkedIn-Ajay_Bora-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://ajay-bora-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ajay--bora-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/AjayBora002"><img src="https://img.shields.io/badge/GitHub-AjayBora002-24292e?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+reliable+data+pipelines;Fine-tuning+deep+learning+models;Shipping+full-stack+apps+to+production;Merged+contributor+to+pgmpy" alt="Typing animation" />
+</a>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Open_to_Internships-2ea043?style=flat-square" alt="Status: Open to Internships" />
-  <img src="https://img.shields.io/badge/Role-Software_Dev_Intern_%40_Buimb_Digital-0969da?style=flat-square" alt="Role: Software Dev Intern @ Buimb Digital" />
-  <img src="https://img.shields.io/badge/Academics-B.Tech_CSE_(AI%2FML)_'28-6f42c1?style=flat-square" alt="Academics: B.Tech CSE (AI/ML) 2028" />
-</p>
+<br/>
 
----
+[![Email](https://img.shields.io/badge/Email-boraajay26%40gmail.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:boraajay26@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ajay_Bora-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajay-bora-79b5b0340/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://ajay-bora-portfolio.vercel.app)
 
-## 📌 Executive Summary
+![Status](https://img.shields.io/badge/Status-Open_to_Internships-2ea043?style=flat-square)
+![Now](https://img.shields.io/badge/Now-SDE_Intern_@_Buimb_Digital-0969da?style=flat-square)
+![Edu](https://img.shields.io/badge/B.Tech_CSE_(AI%2FML)-Class_of_2028-8957e5?style=flat-square)
 
-I am a Computer Science undergraduate (B.Tech AI/ML, 2024–2028) at Amrapali University and currently a **Software Development Intern at Buimb Digital**. My primary focus lies at the intersection of **Data Engineering** and **Full-Stack Development**—designing automated data ingestion pipelines, cleaning and modeling complex datasets, and building high-performance APIs and user interfaces to serve actionable data.
-
-- 💼 **Current Role**: Software Development Intern at **Buimb Digital**, building and deploying full-stack features in production.
-- 🔬 **Open-Source Impact**: Contributor to **[pgmpy](https://github.com/pgmpy/pgmpy)** (Probabilistic Graphical Models in Python) with 2 merged pull requests.
-- 🏗️ **Core Competencies**: Scalable ETL architectures, relational & NoSQL database design, REST API engineering, and machine learning workflows.
-- 🎓 **Education**: B.Tech in Computer Science & Engineering (Artificial Intelligence & Machine Learning) • Class of 2028.
-- 🎯 **Availability**: Open to Data Engineering, Machine Learning, and Backend Engineering internship opportunities.
+</div>
 
 ---
 
-## ⚙️ Data Pipeline Architecture
+## 👋 About Me
 
-```mermaid
-flowchart LR
-    A["01. Ingestion: APIs & DBs"] --> B["02. Validation: Schema & Dedupe"]
-    B --> C["03. Transform: Pandas & SQL"]
-    C --> D["04. Storage: PostgreSQL & S3"]
-    D --> E["05. Serving: FastAPI & React"]
-```
+I'm a **B.Tech CSE (AI/ML)** student at **Amrapali University** who likes turning messy data into systems people can actually use. I build **ETL pipelines**, train and evaluate **ML models**, and ship the **APIs and dashboards** on top of them.
 
-| Phase | Pipeline Scope | Primary Technologies |
-| :--- | :--- | :--- |
-| **01. Ingestion** | Batch extraction, third-party REST APIs, relational databases, CSV streams | Python · Requests · SQLAlchemy |
-| **02. Validation** | Schema validation, type checking, deduplication, anomaly detection | Pandas · Pydantic · Great Expectations |
-| **03. Transformation** | Multi-source joining, data enrichment, feature engineering, SQL aggregations | Pandas · NumPy · SQL |
-| **04. Storage** | Normalized schemas, partitioned tables, optimized indexes, object storage | PostgreSQL · S3 Storage · Redis |
-| **05. Serving** | High-performance REST APIs, analytical endpoints, real-time UI dashboards | FastAPI · React · Next.js |
-
-> **Design Philosophy**: Building resilient data workflows from ingestion to serving—prioritizing schema consistency, data integrity, idempotent pipeline runs, and low-latency querying.
+|  |  |
+| :-- | :-- |
+| 💼 **Now** | Software Developer Intern @ **Buimb Digital** (Jun 2026 – Present) |
+| 🔬 **Open source** | 2 merged PRs in **[pgmpy](https://github.com/pgmpy/pgmpy)** (a GSoC organization) |
+| 🎯 **Looking for** | Data Engineering · Machine Learning · Backend internships |
+| 🧰 **Daily drivers** | Python · SQL · PostgreSQL · FastAPI · React · Docker · Linux |
 
 ---
 
-## 🛠️ Technical Arsenal
+## 📈 Impact at a Glance
 
-<table>
-  <tr>
-    <td width="22%"><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
-      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Data Engineering & ML</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
-      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-      <img src="https://img.shields.io/badge/ETL_Pipelines-0052CC?style=flat-square" alt="ETL Pipelines" />
-      <img src="https://img.shields.io/badge/Data_Modeling-4B32C3?style=flat-square" alt="Data Modeling" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Backend & APIs</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-      <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" alt="REST APIs" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Databases & Caching</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>DevOps & Tooling</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+| 443K+ | 6 hrs → 2 min | 92% R² | ~74% |
+| :---: | :---: | :---: | :---: |
+| records processed in one automated pipeline | batch time cut with dbt + CI | weather forecasting model | lower spectral angle error (Real-ESRGAN fine-tune) |
+
+</div>
 
 ---
 
-## 💼 Experience & Open-Source Contributions
+## 🛠️ Tech Stack
 
-### 🏢 Software Development Intern · Buimb Digital
-*Production Engineering & Full-Stack Systems*
-- Developed, tested, and shipped full-stack features within a live production environment.
-- Architected performant REST endpoints, integrated third-party APIs, and optimized relational database schemas and queries in PostgreSQL.
-- Participated in production deployments, peer code reviews, and continuous integration workflows.
-- **Tech Stack:** `Node.js` · `React` · `PostgreSQL` · `RESTful APIs` · `Git`
+<div align="center">
 
-### 🔬 Open-Source Contributor · [pgmpy](https://github.com/pgmpy/pgmpy)
-*Probabilistic Graphical Models in Python*
-- Merged 2 pull requests into **pgmpy**, an established open-source Python framework for Bayesian networks, Markov models, and probabilistic inference.
-- Improved library routines, enhanced mathematical consistency, and contributed comprehensive unit tests to ensure stability across Python releases.
-- **Tech Stack:** `Python` · `Bayesian Networks` · `NumPy` · `pytest` · `Open-Source Git Workflow`
+**Languages**<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+
+**Data Engineering**<br/>
+<img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
+
+**Machine Learning**<br/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+
+**Backend & Frontend**<br/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
+
+**Cloud & DevOps**<br/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🚲 Weather-Ridership Data Pipeline
+[**Data-Engine-Pipeline →**](https://github.com/AjayBora002/Data-Engine-Pipeline)
 
-### 🌦️ [Data-Engine-Pipeline](https://github.com/AjayBora002/Data-Engine-Pipeline)
-*Automated Multi-Source Climate & Urban Transit ETL Pipeline*
+An automated ETL and analytics pipeline that processes **443K+ records** using a **bronze / silver / gold** architecture on GitHub Actions, with **dbt tests** (uniqueness, null, schema) running in CI. Batch time dropped from **6+ hours to under 2 minutes**. Served through a **FastAPI** backend and **React** dashboard on **PostgreSQL**.
 
-- Orchestrates end-to-end data ingestion by pulling raw climate and transit ridership data from diverse sources.
-- Performs automated schema validation, missing data handling, deduplication, and feature normalization using **Pandas**.
-- Loads clean, structured data into **PostgreSQL** to enable unified analytical queries and correlation studies between weather anomalies and transit volume.
-- **Tech Stack:** `Python` `Pandas` `PostgreSQL` `ETL` `Data Architecture`
+`Python` `dbt` `PostgreSQL` `FastAPI` `React` `GitHub Actions` `Vercel`
 
-</td>
-<td width="50%" valign="top">
+```mermaid
+flowchart LR
+    A[Raw weather and ridership data] --> B[Bronze: raw ingest]
+    B --> C[Silver: cleaned and validated]
+    C --> D[Gold: analytics-ready]
+    D --> E[(PostgreSQL)]
+    E --> F[FastAPI]
+    F --> G[React dashboard]
+    C -. dbt tests in CI .-> C
+```
 
-### 🌐 [Ajay Bora Portfolio](https://ajay-bora-portfolio.vercel.app)
-*Personal Developer Platform & Project Showcase*
+<br/>
 
-- High-performance, responsive portfolio showcasing software architecture, engineering write-ups, and live projects.
-- Built with modern frontend paradigms for sub-second load times and seamless cross-device compatibility.
-- Fully integrated with Vercel CI/CD for automated deployments on every branch push.
-- **Tech Stack:** `React` `JavaScript` `CSS3` `Vercel` `Responsive UI`
+### 🛰️ Depth-Wizard: Sentinel-2 Super-Resolution
+Fine-tuned **Real-ESRGAN (RRDBNet)** on synthetic Sentinel-2 image pairs for **4x super-resolution**, cutting spectral angle error by about **74%** versus the pretrained model (0.99° → 0.26° SAM). Evaluated with **PSNR, SSIM, SAM and ERGAS**, plus a **Streamlit** dashboard with before/after comparison and uncertainty heatmaps.
 
-</td>
-</tr>
-</table>
+`PyTorch` `Real-ESRGAN` `Python` `Streamlit`
+
+<br/>
+
+### 📄 Smart doc-Renamer
+A **serverless** pipeline that reads multi-page PDFs with **OCR + an LLM** and auto-generates standardized filenames. Uses structured JSON schemas and prompt guardrails to limit hallucinations, with batch results delivered as a ZIP through a **presigned S3 URL**.
+
+`AWS Lambda` `S3` `Textract` `Bedrock` `API Gateway` `Python`
+
+<br/>
+
+### 🌾 Poshan-Pahad AI: Multimodal Recommender
+Combines structured regional crop and nutrition data (**MySQL**) with unstructured inputs through the **Google Gemini API** to produce grounded recommendations. Python backend and React UI with strict **JSON schema validation** and prompt optimization to cut token usage and latency.
+
+`Python` `Gemini API` `React` `JavaScript` `MySQL`
 
 ---
 
-## 📊 GitHub Analytics
+## 💼 Experience
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AjayBora002&theme=github_dark" alt="GitHub Profile Summary" />
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AjayBora002&theme=github_dark" alt="Language Distribution" />
-  <img src="https://streak-stats.demolab.com/?user=AjayBora002&theme=dark&hide_border=true" alt="GitHub Streak" />
-</p>
+| Role | Where | When |
+| :-- | :-- | :-- |
+| **Software Developer Intern** | Buimb Digital, Uttarakhand | Jun 2026 – Present |
+| **Data Visualization Intern** | Infosys Springboard | Feb 2026 – Apr 2026 |
+| **Data Science & AI/ML Intern** | YBI Foundation | Jan 2025 – Mar 2025 |
+
+<details>
+<summary><b>What I did in each role</b></summary>
+
+<br/>
+
+**Buimb Digital**: Deployed and managed client web projects on Linux (Ubuntu) VPS servers, handling security, deployment workflows and troubleshooting. Built a payment gateway platform used by real users.
+
+**Infosys Springboard**: Built *Climate Scope*, an ETL pipeline (Python, Pandas) ingesting 132K+ weather records, with a Streamlit + Plotly dashboard across 3,000+ locations. Identified 99th-percentile weather anomalies, seasonal trends and variable correlations.
+
+**YBI Foundation**: Built a regression-based weather forecasting model with **92% R²** on 10,000+ historical records, and cut model training time by 20% by optimizing preprocessing.
+
+</details>
+
+---
+
+## 🔬 Open Source: [pgmpy](https://github.com/pgmpy/pgmpy)
+
+Probabilistic Graphical Models in Python, a GSoC organization.
+
+| PR | Status | Contribution |
+| :-- | :-- | :-- |
+| [#3310](https://github.com/pgmpy/pgmpy/pull/3310) | ✅ Merged | Added a configurable edge-reversal penalty to the SHD metric for weighted causal graph comparison |
+| [#3330](https://github.com/pgmpy/pgmpy/pull/3330) | ✅ Merged | Migrated a 92-file citation system to `sphinx-contrib-bibtex` with a centralized BibTeX database (113 entries) |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AjayBora002&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AjayBora002&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=AjayBora002&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AjayBora002&theme=tokyonight" alt="Profile details" />
+
+</div>
 
 ---
 
 ## 📬 Let's Connect
 
-I am actively seeking **Data Engineering**, **Machine Learning**, and **Full-Stack / Backend** internship opportunities where I can contribute to mission-critical systems and build high-impact software.
+I'm looking for **Data Engineering, Machine Learning and Backend** internships where I can work on real systems. If that sounds like a fit, reach out.
 
 <div align="center">
 
-<a href="mailto:boraajay26@gmail.com"><img src="https://img.shields.io/badge/Email_Me-boraajay26%40gmail.com-007ACC?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/ajay-bora-79b5b0340"><img src="https://img.shields.io/badge/LinkedIn-Ajay_Bora-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://ajay-bora-portfolio.vercel.app"><img src="https://img.shields.io/badge/Live_Portfolio-ajay--bora-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+[![Email](https://img.shields.io/badge/Email_Me-boraajay26%40gmail.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:boraajay26@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajay-bora-79b5b0340/)
+[![Portfolio](https://img.shields.io/badge/Visit-Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://ajay-bora-portfolio.vercel.app)
 
-<br/><br/>
-
-<sub>Focused on building reliable data systems, clean architectures, and performant code.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
 
 </div>
